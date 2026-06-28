@@ -207,29 +207,49 @@ http://localhost:5000
 
 # 📸 Screenshots
 
-### Login Page
+### SignIn Page
 
-(Add Screenshot)
+![SignIn](screenshots/signin.png)
+
+
+---
+### SignUp Page
+
+![SignUp](screenshots/signup.png)
+
 
 ---
 
 ### Dashboard
 
-(Add Screenshot)
+![Dashboard](screenshots/dashboard1.png)
+
+
+---
+
+### Income Analytics
+
+![Income Analytics](screenshots/income.png)
+
 
 ---
 
 ### Expense Analytics
 
-(Add Screenshot)
+![Espense Analytics](screenshots/expense.png)
+
 
 ---
 
 ### AI Financial Insights
 
-(Add Screenshot)
+![AI Insights](screenshots/dashboard2.png)
+
 
 ---
+
+### Transactions
+![Transactions](screenshots/transactions.png)
 
 # 🚀 Future Improvements
 
