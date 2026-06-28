@@ -1,0 +1,273 @@
+# 💰 AI Expense Tracker
+
+An AI-powered Expense Tracker built using the MERN Stack that helps users manage their income and expenses, visualize spending patterns, and receive personalized financial insights using Google's Gemini AI.
+
+---
+
+## 📌 Overview
+
+AI Expense Tracker is a full-stack personal finance management application that allows users to:
+
+- Track income and expenses
+- View financial analytics
+- Visualize spending with charts
+- Download transaction history as CSV
+- Receive AI-generated financial recommendations
+
+The project combines modern web development with Generative AI to provide a smarter budgeting experience.
+
+---
+
+# ✨ Features
+
+### 🔐 User Authentication
+
+- User Registration
+- Secure Login
+- Password Encryption
+- User-specific transactions
+
+---
+
+### 💵 Income Management
+
+- Add Income
+- Delete Income
+- View Income History
+
+---
+
+### 💸 Expense Management
+
+- Add Expense
+- Delete Expense
+- Categorize Expenses
+- View Expense History
+
+---
+
+### 📊 Dashboard Analytics
+
+- Total Income
+- Total Expenses
+- Current Balance
+- Budget Tracking
+- Remaining Budget
+- Average Income
+- Average Expense
+- Highest Spending Category
+- Recent Transactions
+
+---
+
+### 📈 Interactive Charts
+
+- Income vs Expense Chart
+- Expense Category Pie Chart
+
+---
+
+### 🤖 AI Financial Insights (Gemini)
+
+Generate personalized financial advice based on your transactions.
+
+The AI provides:
+
+- 💰 Total Income
+- 💸 Total Expenses
+- 💵 Savings
+- 📊 Highest Spending Category
+- ⭐ Budget Score
+- 📌 Personalized Financial Suggestions
+
+---
+
+### 📥 Export Transactions
+
+Download all transactions as a CSV file for future reference.
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+
+- React.js
+- Styled Components
+- Axios
+- Context API
+
+## Backend
+
+- Node.js
+- Express.js
+
+## Database
+
+- MongoDB Atlas
+- Mongoose
+
+## AI
+
+- Google Gemini API (gemini-2.5-flash)
+
+---
+
+# 📂 Project Structure
+
+```
+AI-Expense-Tracker
+│
+├── backend
+│   ├── controllers
+│   ├── models
+│   ├── routes
+│   ├── db
+│   ├── app.js
+│   └── package.json
+│
+├── frontend
+│   ├── src
+│   │   ├── Components
+│   │   ├── Pages
+│   │   ├── context
+│   │   ├── styles
+│   │   └── utils
+│   └── package.json
+│
+└── README.md
+```
+
+---
+
+# ⚙ Installation
+
+## Clone Repository
+
+```bash
+git clone https://github.com/dhanvarthini-s/AI-Expense-Tracker.git
+```
+
+Go into the project folder.
+
+```bash
+cd AI-Expense-Tracker
+```
+
+---
+
+## Backend Setup
+
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file.
+
+Example:
+
+```env
+PORT=5000
+
+MONGO_URL=YOUR_MONGODB_CONNECTION_STRING
+
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+```
+
+Start backend.
+
+```bash
+npm start
+```
+
+---
+
+## Frontend Setup
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+Frontend runs at:
+
+```
+http://localhost:3000
+```
+
+Backend runs at:
+
+```
+http://localhost:5000
+```
+
+---
+
+# 📸 Screenshots
+
+### Login Page
+
+(Add Screenshot)
+
+---
+
+### Dashboard
+
+(Add Screenshot)
+
+---
+
+### Expense Analytics
+
+(Add Screenshot)
+
+---
+
+### AI Financial Insights
+
+(Add Screenshot)
+
+---
+
+# 🚀 Future Improvements
+
+- Monthly Budget Goals
+- Recurring Transactions
+- Email Notifications
+- Dark Mode
+- Mobile Responsive UI
+- Multiple Currency Support
+- PDF Report Generation
+- Voice Expense Entry
+
+---
+
+# 💡 Learning Outcomes
+
+This project helped me gain hands-on experience with:
+
+- MERN Stack Development
+- REST APIs
+- MongoDB CRUD Operations
+- Authentication
+- React Context API
+- State Management
+- Data Visualization
+- CSV Export
+- Google Gemini AI Integration
+- Git & GitHub
+
+---
+
+# 👩‍💻 Author
+
+**Dhanvarthini S**
+
+GitHub:
+https://github.com/dhanvarthini-s
+
+---
+
+## ⭐ If you like this project, consider giving it a Star!
