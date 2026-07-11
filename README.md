@@ -4,6 +4,14 @@ An AI-powered Expense Tracker built using the MERN Stack that helps users manage
 
 ---
 
+## 🌐 Live Demo
+
+**Frontend:** https://gilded-mooncake-c8c41e.netlify.app/
+
+**Backend API:** https://ai-expense-tracker-backend-td79.onrender.com
+
+---
+
 ## 📌 Overview
 
 AI Expense Tracker is a full-stack personal finance management application that allows users to:
@@ -109,7 +117,15 @@ Download all transactions as a CSV file for future reference.
 
 ## AI
 
-- Google Gemini API (gemini-2.5-flash)
+- Google Gemini API (Gemini-2.5-Flash)
+
+---
+
+## 🚀 Deployment
+
+- Frontend: Netlify
+- Backend: Render
+- Database: MongoDB Atlas
 
 ---
 
@@ -273,6 +289,7 @@ This project helped me gain hands-on experience with:
 - MongoDB CRUD Operations
 - Authentication
 - React Context API
+- Full Stack Deployment using Render and Netlify
 - State Management
 - Data Visualization
 - CSV Export
@@ -288,6 +305,8 @@ This project helped me gain hands-on experience with:
 GitHub:
 https://github.com/dhanvarthini-s
 
+LinkedIn: www.linkedin.com/in/dhanvarthini-sivakumar-715053312
+
 ---
 
-## ⭐ If you like this project, consider giving it a Star!
+## ⭐ If you found this project useful, please consider giving it a star!
