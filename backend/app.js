@@ -5,9 +5,7 @@ const { readdirSync } = require('fs');
 
 require('dotenv').config({ path: './.env' });
 
-console.log("ENV:", process.cwd());
-console.log("PORT =", process.env.PORT);
-console.log("MONGO_URL =", process.env.MONGO_URL);
+
 
 const app = express();
 
