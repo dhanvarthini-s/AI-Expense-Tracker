@@ -200,7 +200,7 @@ http://localhost:3000
 Backend runs at:
 
 ```
-http://localhost:5000
+https://ai-expense-tracker-backend-td79.onrender.com
 ```
 
 ---

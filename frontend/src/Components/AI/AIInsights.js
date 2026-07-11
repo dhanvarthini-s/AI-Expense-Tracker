@@ -14,7 +14,7 @@ function AIInsights() {
 
         try {
             const res = await axios.post(
-                "http://localhost:5000/api/v1/ai-insights",
+                "https://ai-expense-tracker-backend-td79.onrender.com/api/v1/ai-insights",
                 {
                     incomes,
                     expenses
